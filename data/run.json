@@ -1,9 +1,9 @@
 {
-  "at": 1795849844,
+  "at": 1795874650,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 344,
-      "updated": 3147,
+      "new": 0,
+      "updated": 3491,
       "archived": 5,
       "reopened": 5,
       "errors": 0,
@@ -21,12 +21,11 @@
       "listed": 229,
       "on_site": 229,
       "full": true,
-      "photo_fixed": 5,
       "active": 229
     },
     "halykzalog.kz": {
-      "new": 1,
-      "updated": 1033,
+      "new": 0,
+      "updated": 1034,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -58,15 +57,15 @@
       "active": 83
     },
     "berekebank.kz": {
-      "new": 2,
-      "updated": 133,
+      "new": 0,
+      "updated": 135,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 135,
       "on_site": 135,
       "full": true,
-      "photo_fixed": 5,
+      "photo_fixed": 4,
       "active": 135
     },
     "alataucitybank.kz": {
@@ -127,8 +126,8 @@
     "e-sauda.com": {
       "new": 0,
       "updated": 71,
-      "archived": 37,
-      "reopened": 33,
+      "archived": 34,
+      "reopened": 34,
       "errors": 3,
       "listed": 76,
       "on_site": 76,
@@ -139,8 +138,8 @@
   "problems": [
 
   ],
-  "removed_old": 187,
+  "removed_old": 5,
   "total_active": 5564,
-  "total_archive": 58607,
-  "took": 987
+  "total_archive": 58602,
+  "took": 876
 }
