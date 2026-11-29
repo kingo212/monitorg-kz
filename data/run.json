@@ -1,5 +1,5 @@
 {
-  "at": 1795874650,
+  "at": 1795936198,
   "platforms": {
     "sauda.e-qazyna.kz": {
       "new": 0,
@@ -65,7 +65,7 @@
       "listed": 135,
       "on_site": 135,
       "full": true,
-      "photo_fixed": 4,
+      "photo_fixed": 1,
       "active": 135
     },
     "alataucitybank.kz": {
@@ -138,8 +138,8 @@
   "problems": [
 
   ],
-  "removed_old": 5,
+  "removed_old": 0,
   "total_active": 5564,
   "total_archive": 58602,
-  "took": 876
+  "took": 711
 }
