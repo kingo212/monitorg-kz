@@ -1,32 +1,33 @@
 {
-  "at": 1796113671,
+  "at": 1796137884,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 35,
-      "updated": 3163,
-      "archived": 444,
+      "new": 218,
+      "updated": 3158,
+      "archived": 45,
       "reopened": 5,
       "errors": 0,
-      "listed": 3322,
-      "on_site": 3388,
+      "listed": 3484,
+      "on_site": 3578,
       "full": true,
-      "active": 3193
+      "active": 3371
     },
     "etp.adilet.gov.kz": {
-      "new": 133,
-      "updated": 241,
-      "archived": 2,
+      "new": 28,
+      "updated": 374,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 374,
-      "on_site": 374,
+      "listed": 402,
+      "on_site": 402,
       "full": true,
-      "active": 374
+      "photo_fixed": 5,
+      "active": 402
     },
     "halykzalog.kz": {
-      "new": 3,
-      "updated": 1032,
-      "archived": 1,
+      "new": 0,
+      "updated": 1035,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 1035,
@@ -65,13 +66,12 @@
       "listed": 140,
       "on_site": 140,
       "full": true,
-      "photo_fixed": 1,
       "active": 140
     },
     "alataucitybank.kz": {
       "new": 0,
       "updated": 132,
-      "archived": 1,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 132,
@@ -102,15 +102,15 @@
       "active": 48
     },
     "bankffin.kz": {
-      "new": 0,
+      "new": 3,
       "updated": 80,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 80,
-      "on_site": 80,
+      "listed": 83,
+      "on_site": 83,
       "full": true,
-      "active": 80
+      "active": 83
     },
     "bcc.kz": {
       "new": 0,
@@ -124,22 +124,22 @@
       "active": 64
     },
     "e-sauda.com": {
-      "new": 0,
+      "new": 4,
       "updated": 73,
-      "archived": 39,
-      "reopened": 33,
+      "archived": 38,
+      "reopened": 38,
       "errors": 3,
-      "listed": 78,
-      "on_site": 78,
+      "listed": 82,
+      "on_site": 82,
       "full": true,
-      "active": 35
+      "active": 39
     }
   },
   "problems": [
 
   ],
   "removed_old": 0,
-  "total_active": 5420,
-  "total_archive": 59139,
-  "took": 892
+  "total_active": 5633,
+  "total_archive": 59179,
+  "took": 933
 }
