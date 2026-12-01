@@ -1,39 +1,38 @@
 {
-  "at": 1796049100,
+  "at": 1796113671,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 76,
-      "updated": 3526,
-      "archived": 23,
+      "new": 35,
+      "updated": 3163,
+      "archived": 444,
       "reopened": 5,
       "errors": 0,
-      "listed": 3737,
-      "on_site": 3820,
+      "listed": 3322,
+      "on_site": 3388,
       "full": true,
-      "active": 3597
+      "active": 3193
     },
     "etp.adilet.gov.kz": {
-      "new": 48,
-      "updated": 195,
-      "archived": 0,
+      "new": 133,
+      "updated": 241,
+      "archived": 2,
       "reopened": 0,
       "errors": 0,
-      "listed": 243,
-      "on_site": 243,
+      "listed": 374,
+      "on_site": 374,
       "full": true,
-      "photo_fixed": 15,
-      "active": 243
+      "active": 374
     },
     "halykzalog.kz": {
-      "new": 2,
-      "updated": 1031,
-      "archived": 5,
+      "new": 3,
+      "updated": 1032,
+      "archived": 1,
       "reopened": 0,
       "errors": 0,
-      "listed": 1033,
-      "on_site": 1033,
+      "listed": 1035,
+      "on_site": 1035,
       "full": true,
-      "active": 1033
+      "active": 1035
     },
     "nurbank.kz": {
       "new": 0,
@@ -58,8 +57,8 @@
       "active": 83
     },
     "berekebank.kz": {
-      "new": 3,
-      "updated": 137,
+      "new": 0,
+      "updated": 140,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -71,14 +70,14 @@
     },
     "alataucitybank.kz": {
       "new": 0,
-      "updated": 133,
-      "archived": 0,
+      "updated": 132,
+      "archived": 1,
       "reopened": 0,
       "errors": 0,
-      "listed": 133,
-      "on_site": 133,
+      "listed": 132,
+      "on_site": 132,
       "full": true,
-      "active": 133
+      "active": 132
     },
     "hcsbk.kz": {
       "new": 0,
@@ -105,7 +104,7 @@
     "bankffin.kz": {
       "new": 0,
       "updated": 80,
-      "archived": 2,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 80,
@@ -126,21 +125,21 @@
     },
     "e-sauda.com": {
       "new": 0,
-      "updated": 75,
-      "archived": 34,
-      "reopened": 34,
+      "updated": 73,
+      "archived": 39,
+      "reopened": 33,
       "errors": 3,
-      "listed": 80,
-      "on_site": 80,
+      "listed": 78,
+      "on_site": 78,
       "full": true,
-      "active": 41
+      "active": 35
     }
   },
   "problems": [
 
   ],
   "removed_old": 0,
-  "total_active": 5698,
-  "total_archive": 58688,
-  "took": 922
+  "total_active": 5420,
+  "total_archive": 59139,
+  "took": 892
 }
