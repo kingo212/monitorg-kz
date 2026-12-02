@@ -1,72 +1,72 @@
 {
-  "at": 1796199857,
+  "at": 1796224691,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 89,
-      "updated": 2983,
-      "archived": 398,
+      "new": 167,
+      "updated": 3060,
+      "archived": 17,
       "reopened": 5,
       "errors": 0,
-      "listed": 3172,
-      "on_site": 3268,
+      "listed": 3329,
+      "on_site": 3431,
       "full": true,
-      "active": 3067
+      "active": 3222
     },
     "etp.adilet.gov.kz": {
-      "new": 27,
-      "updated": 327,
-      "archived": 75,
+      "new": 0,
+      "updated": 354,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 354,
       "on_site": 354,
       "full": true,
-      "photo_fixed": 32,
       "active": 354
     },
     "halykzalog.kz": {
-      "new": 0,
+      "new": 3,
       "updated": 1030,
-      "archived": 5,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 1030,
-      "on_site": 1030,
+      "listed": 1033,
+      "on_site": 1033,
       "full": true,
-      "active": 1030
+      "active": 1033
     },
     "nurbank.kz": {
       "new": 0,
-      "updated": 203,
-      "archived": 0,
+      "updated": 202,
+      "archived": 1,
       "reopened": 0,
       "errors": 0,
-      "listed": 203,
-      "on_site": 203,
+      "listed": 202,
+      "on_site": 202,
       "full": true,
-      "active": 203
+      "active": 202
     },
     "sale.forte.kz": {
-      "new": 0,
-      "updated": 83,
-      "archived": 0,
+      "new": 2,
+      "updated": 78,
+      "archived": 5,
       "reopened": 0,
       "errors": 0,
-      "listed": 83,
-      "on_site": 83,
+      "listed": 80,
+      "on_site": 80,
       "full": true,
-      "active": 83
+      "active": 80
     },
     "berekebank.kz": {
-      "new": 1,
-      "updated": 140,
+      "new": 5,
+      "updated": 141,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 141,
-      "on_site": 141,
+      "listed": 146,
+      "on_site": 146,
       "full": true,
-      "active": 141
+      "photo_fixed": 1,
+      "active": 146
     },
     "alataucitybank.kz": {
       "new": 0,
@@ -93,7 +93,7 @@
     "eubank.kz": {
       "new": 0,
       "updated": 47,
-      "archived": 1,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 47,
@@ -102,15 +102,15 @@
       "active": 47
     },
     "bankffin.kz": {
-      "new": 3,
-      "updated": 81,
-      "archived": 2,
+      "new": 1,
+      "updated": 84,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 84,
-      "on_site": 84,
+      "listed": 85,
+      "on_site": 85,
       "full": true,
-      "active": 84
+      "active": 85
     },
     "bcc.kz": {
       "new": 0,
@@ -124,13 +124,13 @@
       "active": 64
     },
     "e-sauda.com": {
-      "new": 14,
-      "updated": 77,
-      "archived": 39,
-      "reopened": 38,
+      "new": 0,
+      "updated": 86,
+      "archived": 34,
+      "reopened": 34,
       "errors": 3,
-      "listed": 96,
-      "on_site": 96,
+      "listed": 91,
+      "on_site": 91,
       "full": true,
       "active": 52
     }
@@ -138,8 +138,8 @@
   "problems": [
 
   ],
-  "removed_old": 454,
-  "total_active": 5290,
-  "total_archive": 59203,
-  "took": 921
+  "removed_old": 1,
+  "total_active": 5450,
+  "total_archive": 59220,
+  "took": 903
 }
