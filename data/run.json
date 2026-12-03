@@ -1,43 +1,43 @@
 {
-  "at": 1796224691,
+  "at": 1796286527,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 167,
-      "updated": 3060,
-      "archived": 17,
+      "new": 198,
+      "updated": 3040,
+      "archived": 192,
       "reopened": 5,
       "errors": 0,
-      "listed": 3329,
-      "on_site": 3431,
+      "listed": 3322,
+      "on_site": 3416,
       "full": true,
-      "active": 3222
+      "active": 3233
     },
     "etp.adilet.gov.kz": {
       "new": 0,
-      "updated": 354,
-      "archived": 0,
+      "updated": 285,
+      "archived": 69,
       "reopened": 0,
       "errors": 0,
-      "listed": 354,
-      "on_site": 354,
+      "listed": 285,
+      "on_site": 285,
       "full": true,
-      "active": 354
+      "active": 285
     },
     "halykzalog.kz": {
-      "new": 3,
-      "updated": 1030,
+      "new": 1,
+      "updated": 1033,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 1033,
-      "on_site": 1033,
+      "listed": 1034,
+      "on_site": 1034,
       "full": true,
-      "active": 1033
+      "active": 1034
     },
     "nurbank.kz": {
       "new": 0,
       "updated": 202,
-      "archived": 1,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 202,
@@ -46,9 +46,9 @@
       "active": 202
     },
     "sale.forte.kz": {
-      "new": 2,
-      "updated": 78,
-      "archived": 5,
+      "new": 0,
+      "updated": 80,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 80,
@@ -57,16 +57,15 @@
       "active": 80
     },
     "berekebank.kz": {
-      "new": 5,
-      "updated": 141,
+      "new": 1,
+      "updated": 146,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 146,
-      "on_site": 146,
+      "listed": 147,
+      "on_site": 147,
       "full": true,
-      "photo_fixed": 1,
-      "active": 146
+      "active": 147
     },
     "alataucitybank.kz": {
       "new": 0,
@@ -102,8 +101,8 @@
       "active": 47
     },
     "bankffin.kz": {
-      "new": 1,
-      "updated": 84,
+      "new": 0,
+      "updated": 85,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -126,20 +125,20 @@
     "e-sauda.com": {
       "new": 0,
       "updated": 86,
-      "archived": 34,
+      "archived": 35,
       "reopened": 34,
       "errors": 3,
       "listed": 91,
       "on_site": 91,
       "full": true,
-      "active": 52
+      "active": 51
     }
   },
   "problems": [
 
   ],
-  "removed_old": 1,
-  "total_active": 5450,
-  "total_archive": 59220,
-  "took": 903
+  "removed_old": 180,
+  "total_active": 5393,
+  "total_archive": 59298,
+  "took": 756
 }
