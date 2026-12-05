@@ -1,10 +1,10 @@
 {
-  "at": 1796394043,
+  "at": 1796454631,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 133,
-      "updated": 3282,
-      "archived": 2,
+      "new": 0,
+      "updated": 3415,
+      "archived": 1,
       "reopened": 1,
       "errors": 0,
       "listed": 3507,
@@ -13,9 +13,9 @@
       "active": 3414
     },
     "etp.adilet.gov.kz": {
-      "new": 30,
-      "updated": 306,
-      "archived": 1,
+      "new": 0,
+      "updated": 336,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 336,
@@ -27,7 +27,7 @@
       "new": 0,
       "updated": 1033,
       "archived": 0,
-      "reopened": 1,
+      "reopened": 0,
       "errors": 0,
       "listed": 1033,
       "on_site": 1033,
@@ -101,8 +101,8 @@
       "active": 47
     },
     "bankffin.kz": {
-      "new": 1,
-      "updated": 87,
+      "new": 0,
+      "updated": 88,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -123,8 +123,8 @@
       "active": 64
     },
     "e-sauda.com": {
-      "new": 3,
-      "updated": 88,
+      "new": 0,
+      "updated": 91,
       "archived": 35,
       "reopened": 35,
       "errors": 4,
@@ -137,8 +137,8 @@
   "problems": [
 
   ],
-  "removed_old": 2,
+  "removed_old": 384,
   "total_active": 5636,
-  "total_archive": 59179,
-  "took": 891
+  "total_archive": 58795,
+  "took": 709
 }
