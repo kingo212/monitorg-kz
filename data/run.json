@@ -1,5 +1,5 @@
 {
-  "at": 1796454631,
+  "at": 1796479748,
   "platforms": {
     "sauda.e-qazyna.kz": {
       "new": 0,
@@ -14,13 +14,13 @@
     },
     "etp.adilet.gov.kz": {
       "new": 0,
-      "updated": 336,
+      "updated": 0,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 336,
-      "on_site": 336,
-      "full": true,
+      "listed": 0,
+      "on_site": null,
+      "full": false,
       "active": 336
     },
     "halykzalog.kz": {
@@ -135,10 +135,10 @@
     }
   },
   "problems": [
-
+    "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 336)"
   ],
-  "removed_old": 384,
+  "removed_old": 1,
   "total_active": 5636,
-  "total_archive": 58795,
-  "took": 709
+  "total_archive": 58794,
+  "took": 844
 }
