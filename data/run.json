@@ -1,21 +1,21 @@
 {
-  "at": 1796889385,
+  "at": 1796914576,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 21,
-      "updated": 3075,
-      "archived": 400,
+      "new": 239,
+      "updated": 3095,
+      "archived": 1,
       "reopened": 0,
       "errors": 0,
-      "listed": 3168,
-      "on_site": 3287,
+      "listed": 3407,
+      "on_site": 3526,
       "full": true,
-      "active": 3096
+      "active": 3334
     },
     "etp.adilet.gov.kz": {
       "new": 0,
       "updated": 128,
-      "archived": 58,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 128,
@@ -24,9 +24,9 @@
       "active": 128
     },
     "halykzalog.kz": {
-      "new": 1,
-      "updated": 1032,
-      "archived": 1,
+      "new": 0,
+      "updated": 1033,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 1033,
@@ -48,7 +48,7 @@
     "sale.forte.kz": {
       "new": 0,
       "updated": 81,
-      "archived": 1,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 81,
@@ -57,8 +57,8 @@
       "active": 81
     },
     "berekebank.kz": {
-      "new": 1,
-      "updated": 152,
+      "new": 0,
+      "updated": 153,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -124,21 +124,21 @@
     },
     "e-sauda.com": {
       "new": 0,
-      "updated": 67,
-      "archived": 56,
-      "reopened": 33,
+      "updated": 66,
+      "archived": 38,
+      "reopened": 36,
       "errors": 4,
-      "listed": 73,
-      "on_site": 73,
+      "listed": 72,
+      "on_site": 72,
       "full": true,
-      "active": 32
+      "active": 30
     }
   },
   "problems": [
 
   ],
-  "removed_old": 170,
-  "total_active": 5090,
-  "total_archive": 59496,
-  "took": 913
+  "removed_old": 1,
+  "total_active": 5326,
+  "total_archive": 59498,
+  "took": 917
 }
