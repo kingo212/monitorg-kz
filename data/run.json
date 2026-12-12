@@ -1,5 +1,5 @@
 {
-  "at": 1797060757,
+  "at": 1797085723,
   "platforms": {
     "sauda.e-qazyna.kz": {
       "new": 0,
@@ -137,8 +137,8 @@
   "problems": [
     "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 128)"
   ],
-  "removed_old": 243,
+  "removed_old": 0,
   "total_active": 5293,
   "total_archive": 59284,
-  "took": 929
+  "took": 886
 }
