@@ -1,10 +1,10 @@
 {
-  "at": 1797000663,
+  "at": 1797060757,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 172,
-      "updated": 3129,
-      "archived": 5,
+      "new": 0,
+      "updated": 3301,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 3375,
@@ -24,8 +24,8 @@
       "active": 128
     },
     "halykzalog.kz": {
-      "new": 2,
-      "updated": 1032,
+      "new": 0,
+      "updated": 1034,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -137,8 +137,8 @@
   "problems": [
     "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 128)"
   ],
-  "removed_old": 1,
+  "removed_old": 243,
   "total_active": 5293,
-  "total_archive": 59527,
-  "took": 1026
+  "total_archive": 59284,
+  "took": 929
 }
