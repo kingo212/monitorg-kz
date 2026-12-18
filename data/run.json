@@ -1,16 +1,16 @@
 {
-  "at": 1797531580,
+  "at": 1797596996,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 4,
-      "updated": 2916,
-      "archived": 0,
+      "new": 288,
+      "updated": 2691,
+      "archived": 229,
       "reopened": 0,
       "errors": 0,
-      "listed": 2989,
-      "on_site": 3076,
+      "listed": 3066,
+      "on_site": 3118,
       "full": true,
-      "active": 2920
+      "active": 2979
     },
     "etp.adilet.gov.kz": {
       "new": 0,
@@ -24,8 +24,8 @@
       "active": 0
     },
     "halykzalog.kz": {
-      "new": 1,
-      "updated": 1043,
+      "new": 0,
+      "updated": 1044,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -47,36 +47,36 @@
     },
     "sale.forte.kz": {
       "new": 0,
-      "updated": 81,
-      "archived": 0,
+      "updated": 80,
+      "archived": 1,
       "reopened": 0,
       "errors": 0,
-      "listed": 81,
-      "on_site": 81,
+      "listed": 80,
+      "on_site": 80,
       "full": true,
-      "active": 81
+      "active": 80
     },
     "berekebank.kz": {
-      "new": 0,
+      "new": 1,
       "updated": 155,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 155,
-      "on_site": 155,
+      "listed": 156,
+      "on_site": 156,
       "full": true,
-      "active": 155
+      "active": 156
     },
     "alataucitybank.kz": {
-      "new": 0,
+      "new": 2,
       "updated": 133,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 133,
-      "on_site": 133,
+      "listed": 135,
+      "on_site": 135,
       "full": true,
-      "active": 133
+      "active": 135
     },
     "hcsbk.kz": {
       "new": 0,
@@ -123,22 +123,22 @@
       "active": 62
     },
     "e-sauda.com": {
-      "new": 0,
-      "updated": 78,
-      "archived": 35,
-      "reopened": 35,
+      "new": 7,
+      "updated": 77,
+      "archived": 37,
+      "reopened": 34,
       "errors": 4,
-      "listed": 87,
-      "on_site": 87,
+      "listed": 93,
+      "on_site": 93,
       "full": true,
-      "active": 43
+      "active": 47
     }
   },
   "problems": [
     "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 0)"
   ],
-  "removed_old": 0,
-  "total_active": 4807,
-  "total_archive": 59886,
-  "took": 841
+  "removed_old": 334,
+  "total_active": 4872,
+  "total_archive": 59785,
+  "took": 1143
 }
