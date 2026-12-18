@@ -1,16 +1,16 @@
 {
-  "at": 1797596996,
+  "at": 1797617019,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 288,
-      "updated": 2691,
-      "archived": 229,
+      "new": 7,
+      "updated": 2979,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 3066,
-      "on_site": 3118,
+      "listed": 3076,
+      "on_site": 3128,
       "full": true,
-      "active": 2979
+      "active": 2986
     },
     "etp.adilet.gov.kz": {
       "new": 0,
@@ -25,14 +25,14 @@
     },
     "halykzalog.kz": {
       "new": 0,
-      "updated": 1044,
-      "archived": 0,
+      "updated": 1041,
+      "archived": 3,
       "reopened": 0,
       "errors": 0,
-      "listed": 1044,
-      "on_site": 1044,
+      "listed": 1041,
+      "on_site": 1041,
       "full": true,
-      "active": 1044
+      "active": 1041
     },
     "nurbank.kz": {
       "new": 0,
@@ -48,7 +48,7 @@
     "sale.forte.kz": {
       "new": 0,
       "updated": 80,
-      "archived": 1,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 80,
@@ -57,19 +57,20 @@
       "active": 80
     },
     "berekebank.kz": {
-      "new": 1,
-      "updated": 155,
+      "new": 0,
+      "updated": 156,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 156,
       "on_site": 156,
       "full": true,
+      "photo_fixed": 1,
       "active": 156
     },
     "alataucitybank.kz": {
-      "new": 2,
-      "updated": 133,
+      "new": 0,
+      "updated": 135,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -123,10 +124,10 @@
       "active": 62
     },
     "e-sauda.com": {
-      "new": 7,
-      "updated": 77,
+      "new": 0,
+      "updated": 84,
       "archived": 37,
-      "reopened": 34,
+      "reopened": 37,
       "errors": 4,
       "listed": 93,
       "on_site": 93,
@@ -137,8 +138,8 @@
   "problems": [
     "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 0)"
   ],
-  "removed_old": 334,
-  "total_active": 4872,
-  "total_archive": 59785,
-  "took": 1143
+  "removed_old": 0,
+  "total_active": 4876,
+  "total_archive": 59788,
+  "took": 880
 }
