@@ -1,16 +1,16 @@
 {
-  "at": 1797947515,
+  "at": 1798032871,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 247,
-      "updated": 2439,
-      "archived": 675,
+      "new": 173,
+      "updated": 2438,
+      "archived": 248,
       "reopened": 0,
       "errors": 0,
-      "listed": 2757,
-      "on_site": 2823,
+      "listed": 2692,
+      "on_site": 2770,
       "full": true,
-      "active": 2686
+      "active": 2611
     },
     "etp.adilet.gov.kz": {
       "new": 0,
@@ -24,15 +24,15 @@
       "active": 0
     },
     "halykzalog.kz": {
-      "new": 4,
-      "updated": 1038,
-      "archived": 2,
+      "new": 0,
+      "updated": 1041,
+      "archived": 1,
       "reopened": 0,
       "errors": 0,
-      "listed": 1042,
-      "on_site": 1042,
+      "listed": 1041,
+      "on_site": 1041,
       "full": true,
-      "active": 1042
+      "active": 1041
     },
     "nurbank.kz": {
       "new": 0,
@@ -79,15 +79,15 @@
       "active": 138
     },
     "hcsbk.kz": {
-      "new": 1,
-      "updated": 24,
-      "archived": 9,
+      "new": 4,
+      "updated": 25,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 25,
-      "on_site": 25,
+      "listed": 29,
+      "on_site": 29,
       "full": true,
-      "active": 25
+      "active": 29
     },
     "eubank.kz": {
       "new": 0,
@@ -123,22 +123,22 @@
       "active": 62
     },
     "e-sauda.com": {
-      "new": 4,
-      "updated": 80,
-      "archived": 50,
+      "new": 0,
+      "updated": 74,
+      "archived": 41,
       "reopened": 38,
       "errors": 4,
-      "listed": 93,
-      "on_site": 93,
+      "listed": 83,
+      "on_site": 83,
       "full": true,
-      "active": 37
+      "active": 34
     }
   },
   "problems": [
     "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 0)"
   ],
-  "removed_old": 0,
-  "total_active": 4559,
-  "total_archive": 60239,
-  "took": 1203
+  "removed_old": 466,
+  "total_active": 4484,
+  "total_archive": 60025,
+  "took": 908
 }
