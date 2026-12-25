@@ -1,16 +1,16 @@
 {
-  "at": 1798119640,
+  "at": 1798205524,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 94,
-      "updated": 2294,
-      "archived": 317,
+      "new": 114,
+      "updated": 2065,
+      "archived": 323,
       "reopened": 0,
       "errors": 0,
-      "listed": 2468,
-      "on_site": 2534,
+      "listed": 2252,
+      "on_site": 2341,
       "full": true,
-      "active": 2388
+      "active": 2179
     },
     "etp.adilet.gov.kz": {
       "new": 0,
@@ -24,8 +24,8 @@
       "active": 0
     },
     "halykzalog.kz": {
-      "new": 1,
-      "updated": 1041,
+      "new": 0,
+      "updated": 1042,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -70,7 +70,7 @@
     "alataucitybank.kz": {
       "new": 0,
       "updated": 137,
-      "archived": 1,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 137,
@@ -90,8 +90,8 @@
       "active": 29
     },
     "eubank.kz": {
-      "new": 1,
-      "updated": 47,
+      "new": 0,
+      "updated": 48,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -102,43 +102,44 @@
     },
     "bankffin.kz": {
       "new": 0,
-      "updated": 87,
-      "archived": 0,
+      "updated": 86,
+      "archived": 1,
       "reopened": 0,
       "errors": 0,
-      "listed": 87,
-      "on_site": 87,
+      "listed": 86,
+      "on_site": 86,
       "full": true,
-      "active": 87
+      "active": 86
     },
     "bcc.kz": {
       "new": 0,
-      "updated": 62,
+      "updated": 0,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 62,
-      "on_site": 62,
-      "full": true,
+      "listed": 0,
+      "on_site": null,
+      "full": false,
       "active": 62
     },
     "e-sauda.com": {
-      "new": 0,
-      "updated": 71,
-      "archived": 39,
-      "reopened": 37,
+      "new": 4,
+      "updated": 68,
+      "archived": 36,
+      "reopened": 36,
       "errors": 4,
-      "listed": 80,
-      "on_site": 80,
+      "listed": 81,
+      "on_site": 81,
       "full": true,
-      "active": 32
+      "active": 36
     }
   },
   "problems": [
-    "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 0)"
+    "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 0)",
+    "bcc.kz: список не прочитан или пуст (получено 0, было активных 62)"
   ],
-  "removed_old": 267,
-  "total_active": 4260,
-  "total_archive": 60078,
-  "took": 980
+  "removed_old": 363,
+  "total_active": 4054,
+  "total_archive": 60039,
+  "took": 1217
 }
