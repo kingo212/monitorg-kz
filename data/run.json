@@ -1,16 +1,16 @@
 {
-  "at": 1798205524,
+  "at": 1798289421,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 114,
-      "updated": 2065,
-      "archived": 323,
+      "new": 54,
+      "updated": 2179,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 2252,
-      "on_site": 2341,
+      "listed": 2306,
+      "on_site": 2408,
       "full": true,
-      "active": 2179
+      "active": 2233
     },
     "etp.adilet.gov.kz": {
       "new": 0,
@@ -103,7 +103,7 @@
     "bankffin.kz": {
       "new": 0,
       "updated": 86,
-      "archived": 1,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 86,
@@ -112,19 +112,19 @@
       "active": 86
     },
     "bcc.kz": {
-      "new": 0,
-      "updated": 0,
-      "archived": 0,
+      "new": 1,
+      "updated": 61,
+      "archived": 1,
       "reopened": 0,
       "errors": 0,
-      "listed": 0,
-      "on_site": null,
-      "full": false,
+      "listed": 62,
+      "on_site": 62,
+      "full": true,
       "active": 62
     },
     "e-sauda.com": {
-      "new": 4,
-      "updated": 68,
+      "new": 0,
+      "updated": 72,
       "archived": 36,
       "reopened": 36,
       "errors": 4,
@@ -135,11 +135,10 @@
     }
   },
   "problems": [
-    "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 0)",
-    "bcc.kz: список не прочитан или пуст (получено 0, было активных 62)"
+    "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 0)"
   ],
-  "removed_old": 363,
-  "total_active": 4054,
-  "total_archive": 60039,
-  "took": 1217
+  "removed_old": 321,
+  "total_active": 4108,
+  "total_archive": 59719,
+  "took": 873
 }
