@@ -1,9 +1,9 @@
 {
-  "at": 1798289421,
+  "at": 1798307980,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 54,
-      "updated": 2179,
+      "new": 0,
+      "updated": 2233,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -112,9 +112,9 @@
       "active": 86
     },
     "bcc.kz": {
-      "new": 1,
-      "updated": 61,
-      "archived": 1,
+      "new": 0,
+      "updated": 62,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 62,
@@ -137,8 +137,8 @@
   "problems": [
     "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 0)"
   ],
-  "removed_old": 321,
+  "removed_old": 0,
   "total_active": 4108,
   "total_archive": 59719,
-  "took": 873
+  "took": 781
 }
