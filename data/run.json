@@ -1,5 +1,5 @@
 {
-  "at": 1798376425,
+  "at": 1798395978,
   "platforms": {
     "sauda.e-qazyna.kz": {
       "new": 0,
@@ -91,13 +91,13 @@
     },
     "eubank.kz": {
       "new": 0,
-      "updated": 48,
+      "updated": 0,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 48,
-      "on_site": 48,
-      "full": true,
+      "listed": 0,
+      "on_site": null,
+      "full": false,
       "active": 48
     },
     "bankffin.kz": {
@@ -113,13 +113,13 @@
     },
     "bcc.kz": {
       "new": 0,
-      "updated": 0,
+      "updated": 62,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 0,
-      "on_site": null,
-      "full": false,
+      "listed": 62,
+      "on_site": 62,
+      "full": true,
       "active": 62
     },
     "e-sauda.com": {
@@ -136,10 +136,10 @@
   },
   "problems": [
     "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 0)",
-    "bcc.kz: список не прочитан или пуст (получено 0, было активных 62)"
+    "eubank.kz: список не прочитан или пуст (получено 0, было активных 48)"
   ],
   "removed_old": 0,
   "total_active": 4108,
   "total_archive": 59719,
-  "took": 969
+  "took": 846
 }
