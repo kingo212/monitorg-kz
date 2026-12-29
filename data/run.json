@@ -1,16 +1,16 @@
 {
-  "at": 1798474716,
+  "at": 1798556014,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 140,
-      "updated": 2233,
-      "archived": 0,
+      "new": 320,
+      "updated": 1993,
+      "archived": 380,
       "reopened": 0,
       "errors": 0,
-      "listed": 2447,
-      "on_site": 2552,
+      "listed": 2404,
+      "on_site": 2508,
       "full": true,
-      "active": 2373
+      "active": 2313
     },
     "etp.adilet.gov.kz": {
       "new": 0,
@@ -25,14 +25,14 @@
     },
     "halykzalog.kz": {
       "new": 0,
-      "updated": 1039,
+      "updated": 1036,
       "archived": 3,
       "reopened": 0,
       "errors": 0,
-      "listed": 1039,
-      "on_site": 1039,
+      "listed": 1036,
+      "on_site": 1036,
       "full": true,
-      "active": 1039
+      "active": 1036
     },
     "nurbank.kz": {
       "new": 0,
@@ -57,8 +57,8 @@
       "active": 78
     },
     "berekebank.kz": {
-      "new": 1,
-      "updated": 156,
+      "new": 0,
+      "updated": 157,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -101,9 +101,9 @@
       "active": 48
     },
     "bankffin.kz": {
-      "new": 1,
-      "updated": 84,
-      "archived": 2,
+      "new": 0,
+      "updated": 85,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
       "listed": 85,
@@ -112,8 +112,8 @@
       "active": 85
     },
     "bcc.kz": {
-      "new": 1,
-      "updated": 62,
+      "new": 0,
+      "updated": 63,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -123,15 +123,15 @@
       "active": 63
     },
     "e-sauda.com": {
-      "new": 4,
-      "updated": 63,
-      "archived": 40,
+      "new": 3,
+      "updated": 53,
+      "archived": 54,
       "reopened": 33,
       "errors": 4,
-      "listed": 76,
-      "on_site": 76,
+      "listed": 62,
+      "on_site": 62,
       "full": true,
-      "active": 33
+      "active": 15
     }
   },
   "problems": [
@@ -139,7 +139,7 @@
     "eubank.kz: список не прочитан или пуст (получено 0, было активных 48)"
   ],
   "removed_old": 0,
-  "total_active": 4243,
-  "total_archive": 59731,
-  "took": 980
+  "total_active": 4162,
+  "total_archive": 60135,
+  "took": 1008
 }
