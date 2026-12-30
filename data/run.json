@@ -1,16 +1,16 @@
 {
-  "at": 1798556014,
+  "at": 1798639341,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 320,
-      "updated": 1993,
-      "archived": 380,
+      "new": 107,
+      "updated": 1968,
+      "archived": 346,
       "reopened": 0,
       "errors": 0,
-      "listed": 2404,
-      "on_site": 2508,
+      "listed": 2161,
+      "on_site": 2272,
       "full": true,
-      "active": 2313
+      "active": 2074
     },
     "etp.adilet.gov.kz": {
       "new": 0,
@@ -25,13 +25,13 @@
     },
     "halykzalog.kz": {
       "new": 0,
-      "updated": 1036,
-      "archived": 3,
+      "updated": 0,
+      "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 1036,
-      "on_site": 1036,
-      "full": true,
+      "listed": 0,
+      "on_site": 0,
+      "full": false,
       "active": 1036
     },
     "nurbank.kz": {
@@ -123,23 +123,25 @@
       "active": 63
     },
     "e-sauda.com": {
-      "new": 3,
-      "updated": 53,
-      "archived": 54,
-      "reopened": 33,
+      "new": 7,
+      "updated": 56,
+      "archived": 41,
+      "reopened": 41,
       "errors": 4,
-      "listed": 62,
-      "on_site": 62,
+      "listed": 69,
+      "on_site": 69,
       "full": true,
-      "active": 15
+      "active": 22
     }
   },
   "problems": [
     "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 0)",
+    "halykzalog.kz: список не прочитан или пуст (получено 0, было активных 1036)",
+    "halykzalog.kz: список резко уменьшился (0 против 1036) — в архив никого не отправляю",
     "eubank.kz: список не прочитан или пуст (получено 0, было активных 48)"
   ],
-  "removed_old": 0,
-  "total_active": 4162,
-  "total_archive": 60135,
-  "took": 1008
+  "removed_old": 463,
+  "total_active": 3930,
+  "total_archive": 60018,
+  "took": 910
 }
