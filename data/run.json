@@ -1,16 +1,16 @@
 {
-  "at": 1798639341,
+  "at": 1798726712,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 107,
-      "updated": 1968,
-      "archived": 346,
-      "reopened": 0,
+      "new": 80,
+      "updated": 1738,
+      "archived": 338,
+      "reopened": 1,
       "errors": 0,
-      "listed": 2161,
-      "on_site": 2272,
+      "listed": 1903,
+      "on_site": 2011,
       "full": true,
-      "active": 2074
+      "active": 1817
     },
     "etp.adilet.gov.kz": {
       "new": 0,
@@ -46,25 +46,25 @@
       "active": 201
     },
     "sale.forte.kz": {
-      "new": 0,
+      "new": 6,
       "updated": 78,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 78,
-      "on_site": 78,
+      "listed": 84,
+      "on_site": 84,
       "full": true,
-      "active": 78
+      "active": 84
     },
     "berekebank.kz": {
       "new": 0,
-      "updated": 157,
+      "updated": 0,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
-      "listed": 157,
-      "on_site": 157,
-      "full": true,
+      "listed": 0,
+      "on_site": null,
+      "full": false,
       "active": 157
     },
     "alataucitybank.kz": {
@@ -123,8 +123,8 @@
       "active": 63
     },
     "e-sauda.com": {
-      "new": 7,
-      "updated": 56,
+      "new": 0,
+      "updated": 63,
       "archived": 41,
       "reopened": 41,
       "errors": 4,
@@ -138,10 +138,11 @@
     "etp.adilet.gov.kz: список не прочитан или пуст (получено 0, было активных 0)",
     "halykzalog.kz: список не прочитан или пуст (получено 0, было активных 1036)",
     "halykzalog.kz: список резко уменьшился (0 против 1036) — в архив никого не отправляю",
+    "berekebank.kz: список не прочитан или пуст (получено 0, было активных 157)",
     "eubank.kz: список не прочитан или пуст (получено 0, было активных 48)"
   ],
-  "removed_old": 463,
-  "total_active": 3930,
-  "total_archive": 60018,
-  "took": 910
+  "removed_old": 74,
+  "total_active": 3679,
+  "total_archive": 60281,
+  "took": 767
 }
