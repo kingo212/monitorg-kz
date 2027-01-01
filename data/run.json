@@ -1,10 +1,10 @@
 {
-  "at": 1798726712,
+  "at": 1798815058,
   "platforms": {
     "sauda.e-qazyna.kz": {
-      "new": 80,
-      "updated": 1738,
-      "archived": 338,
+      "new": 0,
+      "updated": 1818,
+      "archived": 1,
       "reopened": 1,
       "errors": 0,
       "listed": 1903,
@@ -46,8 +46,8 @@
       "active": 201
     },
     "sale.forte.kz": {
-      "new": 6,
-      "updated": 78,
+      "new": 0,
+      "updated": 84,
       "archived": 0,
       "reopened": 0,
       "errors": 0,
@@ -141,8 +141,8 @@
     "berekebank.kz: список не прочитан или пуст (получено 0, было активных 157)",
     "eubank.kz: список не прочитан или пуст (получено 0, было активных 48)"
   ],
-  "removed_old": 74,
+  "removed_old": 0,
   "total_active": 3679,
   "total_archive": 60281,
-  "took": 767
+  "took": 706
 }
